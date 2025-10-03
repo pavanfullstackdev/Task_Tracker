@@ -3,7 +3,9 @@
 A modern, responsive task management application built with **React 19**, **Ant Design 5**, **Tailwind CSS**, and **Zustand** for state management. Supports **drag-and-drop**, **task CRUD operations**, **task filtering by date**, and **task status tracking**.
 
 ---
-
+# Live demo
+https://daily-tasks-trackers.netlify.app/
+---
 ## Features
 
 - **Add, Edit & Delete Tasks**  
